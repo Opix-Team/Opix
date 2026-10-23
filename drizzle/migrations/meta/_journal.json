@@ -8,6 +8,13 @@
       "when": 1789904165201,
       "tag": "0000_create_passkeys",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792742754527,
+      "tag": "0001_bind_passkeys_to_relying_party",
+      "breakpoints": true
     }
   ]
 }
