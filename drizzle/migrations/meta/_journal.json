@@ -15,6 +15,13 @@
       "when": 1792742754527,
       "tag": "0001_bind_passkeys_to_relying_party",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796932052201,
+      "tag": "0002_tighten_invites_profiles_policies",
+      "breakpoints": true
     }
   ]
 }

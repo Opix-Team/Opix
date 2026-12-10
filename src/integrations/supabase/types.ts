@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.1"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -27,6 +27,7 @@ export type Database = {
           scopes: string[]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at?: string | null
@@ -70,6 +71,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           app_icon?: string | null
           app_name: string
@@ -114,6 +116,7 @@ export type Database = {
           response: Json | null
           status_code: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -154,6 +157,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           config?: Json | null
           created_at?: string
@@ -186,6 +190,7 @@ export type Database = {
           id: string
           invite_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_data?: Json | null
@@ -224,6 +229,7 @@ export type Database = {
           updated_at: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           authorization_id?: string | null
           created_at?: string
@@ -260,6 +266,7 @@ export type Database = {
           used_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           code_hash: string
           created_at?: string
@@ -285,6 +292,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           challenge: string
           created_at?: string
@@ -316,6 +324,7 @@ export type Database = {
           transports: string[]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           counter?: number
           created_at?: string
@@ -351,6 +360,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -374,7 +384,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      generate_api_key: { Args: never; Returns: string }
+      generate_api_key: { Args: Record<PropertyKey, never>; Returns: string }
       get_integration_secret: {
         Args: { _integration_id: string; _key: string }
         Returns: string
